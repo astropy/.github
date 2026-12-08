@@ -8,15 +8,16 @@ allowlist = "https://raw.githubusercontent.com/astropy/.github/main/contributor-
 message = """
 Hi 👋 and thank you for your contribution! 🙏
 
-This pull request is being closed automatically - but don't worry, we may re-open it if you carefully follow these instructions.
+**If you DO NOT use Astropy in your own work or develop a scientific Python package, then your PR will remain closed.** Unfortunately, we do not accept pull requests from people who only want to contribute to an open-source project.
 
-Join the astropy slack using [this invite link](https://join.slack.com/t/astropy/shared_invite/zt-4c1p8lbom-GuaB46o3rPd0ZRJh6MR_kQ), head over to the **#new-contributor-requests** channel, and introduce yourself with a post that includes:
+**If you DO use Astropy or develop a scientific Python package**, we may re-open this pull request if you do the following:
 
-1. Background about your current occupation or affiliation.
-
-2. How the bug or missing feature affects your work.
-
-We strongly encourage contributions from people that use astropy or actively develop related scientific Python packages. We look forward to hearing from you and growing the Astropy community!
+1. Join the Astropy Slack with [this invite link](https://join.slack.com/t/astropy/shared_invite/zt-4c1p8lbom-GuaB46o3rPd0ZRJh6MR_kQ).
+2. Go to the **#new-contributor-requests** channel.
+3. Post a short message that includes:
+   - **How you use Astropy, and how this bug or missing feature affects your work.**
+   - Your job or field of study, and where you work or study.
+   - A link to this pull request.
 """
 maintainer_preamble = """
 If you know this is a genuine user and the PR is is compliance with the [AI policy](https://github.com/astropy/astropy-project/blob/main/policies/ai-policy.md), you may re-open this straight away. After two successful merged pull requests, the user will be added to the allowlist and future PRs will no longer be closed automatically.
